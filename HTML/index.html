@@ -6,6 +6,14 @@
     <style>
       #welcomeBanner {background-color: blue;}
       .highlight {background-color: yellow;}
+      .eventimg {border:2px solid black;}
+      table, td{
+        padding: 1px;
+        background-color: rgb(6, 216, 248);
+        border: 2px solid pink;
+        border-collapse: collapse;
+      }
+      table {width:100%;}
     </style>
   </head>
   <body>
@@ -25,7 +33,51 @@
         <p><span style="color:red; font:bold;">Special Offer</span></p>
       </div>
       <section id="home">Home</section>
-      <section id="events">Events</section>
+      <section id="events">
+        <h3>Community Events</h3>
+        <table>
+          <tr>
+            <td>
+              <figure>
+                <img class="eventimg" src="img1.jpg" alt="Img1" title="Event1" />
+                <figcaption>caption1</figcaption>
+              </figure>
+            </td>
+            <td>
+              <figure>
+                <img class="eventimg" src="img2.jpg" alt="Img2" title="Event2">
+                <figcaption>Caption2</figcaption>
+              </figure>
+            </td>
+            <td>
+              <figure>
+                <img class="eventimg" src="img3.jpg" alt="Img3" title="Event3">
+                <figcaption>Caption3</figcaption>
+              </figure>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <figure>
+                <img class="eventimg" src="img4.jpg" alt="Img4" title="Event4" />
+                <figcaption>caption1</figcaption>
+              </figure>
+            </td>
+            <td>
+              <figure>
+                <img class="eventimg" src="img5.jpg" alt="Img5" title="Event5">
+                <figcaption>Caption2</figcaption>
+              </figure>
+            </td>
+            <td>
+              <figure>
+                <img class="eventimg" src="img6.jpg" alt="Img6" title="Event6">
+                <figcaption>Caption3</figcaption>
+              </figure>
+            </td>
+          </tr>
+        </table>
+      </section>
       <section id="contact">Contact</section>
     </main>
     <!--Footer-->
